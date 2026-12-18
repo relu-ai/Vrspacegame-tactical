@@ -1,0 +1,27 @@
+{
+  "name": "vrspacegame-tactical",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A WebXR space stealth game: one unarmed ship, one hunter, nukes and an asteroid field.",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "serve": "python3 -m http.server 8000",
+    "sim": "node tools/sim/duel.mjs 12",
+    "sim:nukes": "node tools/sim/nuke-odds.mjs",
+    "sim:escape": "node tools/sim/escape.mjs",
+    "sim:lock": "node tools/sim/lock-time.mjs",
+    "sim:physics": "node tools/sim/physics.mjs",
+    "sim:gforce": "node tools/sim/g-force.mjs",
+    "test": "python3 tests/run.py"
+  },
+  "dependencies": {
+    "@fontsource/share-tech-mono": "^5.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "iwer": "^2.9.2",
+    "prettier": "^3.0.0"
+  }
+}
